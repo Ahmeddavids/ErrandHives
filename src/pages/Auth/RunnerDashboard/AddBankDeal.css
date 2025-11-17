@@ -1,0 +1,306 @@
+.bank-account-page {
+  padding: 40px;
+  background: #f9fafb;
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+  
+}
+
+.bank-header {
+  margin-bottom: 30px;
+}
+
+.bank-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.bank-header p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.bank-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  height: 400px;
+  max-width: 1000px;
+}
+
+.bank-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.bank-icon {
+  color: #2563eb;
+  font-size: 24px;
+}
+
+.bank-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.bank-empty-icon {
+  background: #f3e8ff;
+  color: #8b5cf6;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.bank-empty-title {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.bank-empty-subtitle {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.bank-add-btn {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.bank-add-btn:hover {
+  background: #7c3aed;
+}
+
+
+.bank-wrapper {
+  width: 100%;
+  padding: 30px;
+}
+
+.bank-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.bank-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+.bank-icon {
+  width: 38px;
+  height: 38px;
+}
+
+.bank-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 35px 30px;
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e5e5;
+  position: relative;
+}
+
+.verified-badge {
+  background: #d8f5dd;
+  color: #3ba566;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.bank-card-actions {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f7f7f7;
+  border: 1px solid #dcdcdc;
+  padding: 6px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #efefef;
+}
+
+.delete-btn {
+  background: #ffeeee;
+  border: 1px solid #ffcdcd;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #d70000;
+}
+
+.delete-btn:hover {
+  background: #ffdede;
+}
+
+.bank-info {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.label {
+  font-size: 14px;
+  color: #7d7d7d;
+  margin-bottom: 6px;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+@media (max-width: 1440px) {
+  .bank-wrapper {
+    padding: 25px;
+  }
+
+  .bank-card {
+    padding: 30px;
+  }
+}
+
+
+
+@media (max-width: 1366px) {
+  .bank-account-page {
+    padding: 30px;
+  }
+
+  .bank-card {
+    max-width: 900px;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .bank-account-page {
+    padding: 25px;
+  }
+
+  .bank-card {
+    height: auto;
+    padding: 28px;
+  }
+
+  .bank-card-actions {
+    top: 20px;
+    right: 20px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .bank-account-page {
+    padding: 20px;
+  }
+
+  .bank-wrapper {
+    padding: 20px;
+  }
+
+  .bank-card {
+    width: 100%;
+    padding: 24px;
+  }
+
+  .bank-header h2 {
+    font-size: 22px;
+  }
+
+  .bank-card-actions {
+    gap: 8px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .bank-account-page {
+    padding: 15px;
+  }
+
+  .bank-card {
+    padding: 20px;
+  }
+
+  .bank-header h2 {
+    font-size: 20px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .verified-badge {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+}
+
+
+
+@media (max-width: 360px) {
+  .bank-account-page {
+    padding: 10px;
+  }
+
+  .bank-card {
+    padding: 16px;
+  }
+
+  .bank-header h2 {
+    font-size: 18px;
+  }
+
+  .bank-empty-title {
+    font-size: 14px;
+  }
+}
